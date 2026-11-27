@@ -286,7 +286,7 @@ export const AiCopilotWidget = () => {
                 {loadingMatch && (
                   <div className="py-12 text-center text-xs text-muted-foreground space-y-2">
                     <Sparkles className="h-6 w-6 text-accent mx-auto animate-spin-slow" />
-                    <p>Scoring 12,000+ alumni by skills and career paths...</p>
+                    <p>Scoring 208 curated alumni by skills and career paths...</p>
                   </div>
                 )}
 

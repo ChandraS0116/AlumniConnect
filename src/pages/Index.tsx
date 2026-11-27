@@ -47,7 +47,7 @@ const Index = () => {
           <div className="max-w-3xl animate-fade-up">
             <Badge className="bg-accent-soft text-accent-foreground border-0 mb-6 px-3 py-1.5">
               <Sparkles className="h-3.5 w-3.5 mr-1.5" />
-              Andhra University · Est. 1926 · 12,000+ alumni worldwide
+              Andhra University · Est. 1926 · 208 curated alumni
             </Badge>
             <h1 className="font-serif text-5xl md:text-7xl font-bold text-primary-foreground leading-[1.05]">
               Where wisdom meets <span className="text-gold italic">ambition</span>.

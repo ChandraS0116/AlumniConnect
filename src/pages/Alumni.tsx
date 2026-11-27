@@ -48,7 +48,7 @@ const Alumni = () => {
           <div className="text-xs uppercase tracking-[0.25em] text-accent font-semibold">Directory</div>
           <h1 className="font-serif text-5xl font-bold text-primary mt-2">Alumni Network</h1>
           <p className="text-muted-foreground mt-3 text-lg">
-            Explore 200+ verified Andhra University graduates across industries, batches, and global institutions.
+            Explore a curated directory of 208 notable Andhra University alumni across industries, batches, and global institutions.
           </p>
         </div>
 
